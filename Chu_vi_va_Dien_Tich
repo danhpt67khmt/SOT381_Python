@@ -1,0 +1,4 @@
+A=int(input("Nhập vào chiều rộng "))
+B=int(input("Nhập vào chiều dài "))
+print(" Chu vi hình chữ nhật là ", 2 * (A + B))
+print(" Diện tích hình chữ nhật là ", A * B)

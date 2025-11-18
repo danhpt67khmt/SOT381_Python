@@ -1,0 +1,7 @@
+a=float(input("Nhập cân nặng của bạn (kg) ")); b=float(input("Nhập chiều cao của bạn (m) "));x= a / (b*b) ; print("Chỉ số khối cơ thể  ", x) 
+if x<18.5: print("Phân loại Bình thường và Nguy cơ phát triển bệnh Trung bình. ")
+elif x<24.9: print("Phân loại Bình thường và Nguy cơ phát triển bệnh Trung bình. ")
+elif x<29.9: print("Phân loại Hơi béo và Nguy cơ phát triển bệnh Cao. ")
+elif x <34.9: print("Phân loại Béo phì cấp độ 1 và Nguy cơ phát triển bệnh Cao. ")
+elif x<39.9: print("Phân loại Béo phì cấp độ 2 và Nguy cơ phát triển bệnh Rất cao. ")
+else : print("Phân loại Béo phì cấp độ 3 và Nguy cơ phát triển bệnh Nguy hiểm. ")

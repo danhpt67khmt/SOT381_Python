@@ -1,0 +1,2 @@
+A=int(input("Nhập nhiệt độ Celsius "))
+print(" Nhiệt độ thang Fahrenheit ", (A*9/5)+32)

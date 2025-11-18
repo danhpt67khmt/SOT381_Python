@@ -1,0 +1,5 @@
+#Tính lãi suất đơn
+a=int(input("Nhập số tiền gửi "))
+b=int(input("Nhập số tháng gửi "))
+S=(a*b*0.05)/12
+print("Số tiền lãi là ",S)

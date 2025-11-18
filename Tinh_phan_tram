@@ -1,0 +1,4 @@
+#Tính phần trăm
+a=int(input("Nhập số "))
+b=int(input("Nhập phần trăm "))
+print(f"{b}% của {a} là ",a*b/100)

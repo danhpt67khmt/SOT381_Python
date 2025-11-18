@@ -1,0 +1,5 @@
+#Giới thiệu bản thân
+a=input("Nhập họ tên ")
+b=input("Nhập tuổi ")
+c=input("Nhập quê quán ")
+print("Xin chào, tôi là ",a+"," ,b, "tuổi, đến từ", c )

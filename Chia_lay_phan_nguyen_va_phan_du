@@ -1,0 +1,4 @@
+#Chia lấy phần nguyên và phần dư
+a=int(input("Nhập số nguyên thứ nhất "))
+b=int(input("Nhập số nguyên thứ hai "))
+print("Phần nguyên", a//b,"Phần dư", a %  b)

@@ -1,0 +1,5 @@
+#Tính điểm trung bình
+a=int(input("Nhập điểm môn toán "))
+b=int(input("Nhập điểm môn lý "))
+c=int(input("Nhập điểm môn hóa "))
+print("Điểm trung bình là",(a+b+c)/3,"điểm")

@@ -1,0 +1,6 @@
+#Tính tiền sau giảm giá cố định
+a=int(input("Nhập giá trị đơn hàng "))
+b=int(input("Nhập phần trăm giảm giá "))
+print(f"Số tiền cần phải trả sau khi giảm giá{b}% là ",a-(a*b/100))
+
+

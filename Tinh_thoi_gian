@@ -1,0 +1,5 @@
+#Tính thời gian
+a=int(input("Nhập giờ hiện tại "))
+b=int(input("Nhập phút hiện tại "))
+c=int(input("Nhập giây hiện tại "))
+print("Tổng số giây là ",a*3600 + b*60 + c )

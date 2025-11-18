@@ -1,0 +1,4 @@
+A=int(input("Nhập vào số thứ nhất "))
+B=int(input("Nhập vào số thứ hai "))
+print(" Tổng hai số là ", A + B)
+print(" Tích hai số là ", A * B)

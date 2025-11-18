@@ -1,0 +1,4 @@
+#Tính vận tốc
+a=int(input("Nhập quãng đường (km) "))
+b=int(input("Nhập thời gian (giờ) "))
+print("Vận tốc đạt được là ",a/b,"km/h")

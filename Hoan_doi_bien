@@ -1,0 +1,4 @@
+#Hoán đổi giá trị hai biến
+a=int(input("Nhập giá trị biến a "))
+b=int(input("Nhập giá trị biến b "))
+print("Sau hoán đổi giá trị biến, giá trị biến a là", b , "và giá trị biến b là", a)

@@ -1,0 +1,4 @@
+#Tính số giờ làm việc
+a=int(input("Nhập số giờ làm việc mỗi ngày "))
+b=int(input("Nhập số ngày làm việc trong tháng "))
+print("Tổng số giờ làm việc trong tháng này là", a*b)

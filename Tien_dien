@@ -1,0 +1,2 @@
+A=int(input("Nhập số kWh điện tiêu thụ "))
+print(" Số tiền cần phải trả là ", A*2000, "VND")

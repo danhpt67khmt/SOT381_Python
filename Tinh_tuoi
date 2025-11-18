@@ -1,0 +1,3 @@
+#Tính tuổi năm 2024
+a=int(input("Nhập vào năm sinh của bạn "))
+print("Tuổi của bạn là ",2024-a)
