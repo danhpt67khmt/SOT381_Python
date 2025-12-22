@@ -12,10 +12,8 @@ print("Giá trị nhỏ nhất là:", nho_nhat)
 max= a
 if b>max:
     max=b
-    print(f"Giá trị lớn nhất là {max}")
 elif c>max:
     max=c
-    print(f"Giá trị lớn nhất là {max}")
 else:
     max=a
-    print(f"Giá trị lớn nhất là {max}")
+print(f"Giá trị lớn nhất là {max}")
