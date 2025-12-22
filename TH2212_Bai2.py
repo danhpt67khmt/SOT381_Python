@@ -12,7 +12,7 @@ print("Giá trị nhỏ nhất là:", nho_nhat)
 max= a
 if b>max:
     max=b
-elif c>max:
+if c>max:
     max=c
 else:
     max=a
