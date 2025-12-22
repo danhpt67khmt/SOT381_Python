@@ -17,3 +17,11 @@ if c>max:
 else:
     max=a
 print(f"Giá trị lớn nhất là {max}")
+min= a
+if b<min:
+    min=b
+if c<min:
+    min=c
+else:
+    min=a
+print(f"Giá trị nhỏ nhất là {min}")
